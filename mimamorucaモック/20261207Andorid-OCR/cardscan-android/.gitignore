@@ -1,0 +1,23 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures/
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# Local signing credentials and environment settings
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+!.env.example
+
+# Temporary instrumentation test for local image inspection
+/cardscan/mlkit/src/androidTest/kotlin/com/mimamoruca/cardscan/mlkit/TmpFusionDumpTest.kt
